@@ -3,7 +3,8 @@ import requests
 import sqlite3
 
 DB_PATH = "poke.db"
-POKE_API_URL = "https://pokeapi.co/api/v2/pokemon?limit=150&offset=0"
+# POKE_API_URL = "https://pokeapi.co/api/v2/pokemon?limit=150&offset=0"
+POKE_API_URL = "https://pokeapi.co/api/v2/pokemon?limit=1&offset=150"
 
 def fetch_pokemon_list():
     print("Fetching list of first 150 Pokémon...")
